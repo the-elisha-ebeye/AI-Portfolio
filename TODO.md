@@ -13,8 +13,10 @@ Things to fix, confirm or add before (and after) the site goes live.
 - [ ] **HokmAI public link:** add one if a demo or public repo ever exists (the repo is private).
 - [ ] **Review the 5 Insights articles** and edit them into your own voice. Add publication dates
       only when they are actually published.
-- [ ] **Decide the domain.** `SITE_URL` defaults to `https://elishaebeye.vercel.app`, which currently
-      serves the old portfolio.
+- [ ] **Confirm the domain.** The new site is deployed to the existing Vercel project
+      `elishaebeye` (https://elishaebeye.vercel.app), replacing the old portfolio there. That project's
+      Git connection still points at `the-elisha-ebeye/Portfolio-site`: reconnect it to `AI-Portfolio`
+      (or disconnect it) so a push to the old repo can't redeploy the old site.
 
 ## Setup before launch
 
@@ -22,7 +24,7 @@ Things to fix, confirm or add before (and after) the site goes live.
       `CONTACT_FROM_EMAIL` and `CONTACT_TO_EMAIL` (see `.env.example`). Until then the form
       honestly reports that it can't send and offers a pre-filled email.
 - [ ] Send one real test enquiry after configuring Resend (only the mocked path is tested).
-- [ ] Deploy (Vercel is the simplest fit) and set the environment variables there.
+- [x] Deploy to Vercel with `SITE_URL` set. Add the Resend variables there once ready.
 - [ ] Submit the sitemap to Google Search Console.
 
 ## Engineering improvements
